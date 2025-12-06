@@ -1,0 +1,18 @@
+[project]
+name = "honeypie"
+version = "0.1.0"
+description = "Adaptive, psychologically driven honeypot that personalizes fake assets to each attacker."
+requires-python = ">=3.9"
+authors = [
+  { name = "HoneyPie", email = "example@example.com" },
+]
+readme = "README.md"
+license = { text = "Proprietary" }
+
+[project.optional-dependencies]
+# For now we keep it dependency-light. Add web frameworks or storage backends later.
+# web = ["fastapi", "uvicorn"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
